@@ -1,0 +1,16 @@
+output_dir: outputs/brats2018_mvnet
+
+data:
+  root: D:/datasets/MICCAI_BraTS_2018_Data_Training
+
+train:
+  epochs: 1000
+  batch_size: 1
+  eval_batch_size: 1
+  lr: 0.0001
+  weight_decay: 0.00001
+  amp: true
+  grad_clip: 12.0
+  save_every: 100
+  evaluate_every: 0
+  device: cuda
